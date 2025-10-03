@@ -1,0 +1,46 @@
+html {
+}
+textarea {
+    font-size: 1rem;
+    background: transparent;
+    width: 30rem;
+}
+
+body {
+    margin:0;
+    min-height: 100vh;
+	display:flex;
+    align-items:flex-start;
+    gap: 1rem;
+    font-family: verdana;
+    background: linear-gradient(to bottom, white, black);
+}
+
+.body {
+    display:flex;
+    gap:1rem;
+    flex-wrap: wrap;
+    padding: 1rem;
+}
+
+.section{
+    display:flex;
+    flex-direction: column;
+    gap: 1rem;
+    background: hsl(0deg, 0%, 85%);
+    border-radius: 1rem;
+    padding: 1rem;
+    box-shadow: 0rem 1rem 1rem -0.5rem black
+}
+
+.input_col {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.inputblock {
+    display: flex;
+    gap: 1rem;
+    justify-content:space-between;
+}
